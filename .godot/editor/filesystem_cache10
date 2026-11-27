@@ -1,5 +1,5 @@
 9cad1ddce9e5a63143ba340c9520626b
-::res://::1795695667
+::res://::1795779603
 export_presets.cfg::TextFile::-1::1791320779::0::1::::<><><>0<>0<><>::
 Main.tscn::PackedScene::8340090710575061661::1791318365::0::1::::<><><>0<>0<><>::res://scripts/GameMain.gd
 README.md::TextFile::-1::1791318365::0::1::::<><><>0<>0<><>::
@@ -35,6 +35,6 @@ red_enemy_spritesheet.png::CompressedTexture2D::7443231087991229886::1791318327:
 red_potion.png::CompressedTexture2D::4222604384986155508::1791318327::1791318532::1::::<><><>0<>0<>9b0b152bf974ee1684e4cd97ec1ffb28<>res://.godot/imported/red_potion.png-17120717aa47764eb88d81114b706802.ctex::
 sentinel_spritesheet.png::CompressedTexture2D::9196470025369516041::1791318327::1791318532::1::::<><><>0<>0<>ac1aa08824d4de1aabd5ec963536d610<>res://.godot/imported/sentinel_spritesheet.png-ef72643f132b8dcfcb4e5f65dc118aee.ctex::
 weapons.png::CompressedTexture2D::7175003704769554474::1791318327::1791318534::1::::<><><>0<>0<>1fe03cd8f1018f50861121dc04f554d0<>res://.godot/imported/weapons.png-27a166622c698fac517fe46c631961ee.ctex::
-::res://scripts/::1791320391
-GameData.gd::GDScript::2019101376095467320::1791320391::0::1::::GameData<>RefCounted<><>0<>0<><>::
+::res://scripts/::1795774467
+GameData.gd::GDScript::2019101376095467320::1795774467::0::1::::GameData<>RefCounted<><>0<>0<><>::
 GameMain.gd::GDScript::5553253970695977867::1791320391::0::1::::<>Node2D<><>0<>0<><>::

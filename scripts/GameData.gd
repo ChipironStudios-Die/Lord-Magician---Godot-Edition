@@ -256,6 +256,26 @@ static func _static_init() -> void:
 			LightDef.new(Vector2(1.5, 13.5), void_purple),
 			LightDef.new(Vector2(14.5, 13.5), void_purple),
 		]),
+		LevelDef.new("Nivel 9 - El Parque", _decode(MAP_9), Vector2(7.5, 7.5), [
+			EnemySpawn.new(Vector2(7.5, 9.5), 300.0, EnemyType.MELEE),
+			EnemySpawn.new(Vector2(3.5, 3.5), 300.0, EnemyType.RANGED),
+			EnemySpawn.new(Vector2(12, 2.5), 500.0, EnemyType.TANK),
+			EnemySpawn.new(Vector2(11.5, 6.5), 500.0, EnemyType.TANK),
+			EnemySpawn.new(Vector2(12.5, 10.5), 300.0, EnemyType.RANGED),
+			EnemySpawn.new(Vector2(6.5, 12.5), 200.0, EnemyType.MELEE),
+			EnemySpawn.new(Vector2(7.5, 11.5), 200.0, EnemyType.MELEE),
+			EnemySpawn.new(Vector2(8.5, 13.5), 200.0, EnemyType.MELEE),
+			EnemySpawn.new(Vector2(3.5, 11.5), 250.0, EnemyType.RANGED),
+		], [
+			LightDef.new(Vector2(6.5, 7.5), torch),
+			LightDef.new(Vector2(5, 2.5), torch),
+			LightDef.new(Vector2(8.5, 2), torch),
+			LightDef.new(Vector2(4, 7.5), torch),
+			LightDef.new(Vector2(4, 12), torch),
+			LightDef.new(Vector2(14, 5.5), torch),
+			LightDef.new(Vector2(12.5, 10.5), torch),
+			LightDef.new(Vector2(7.5, 12.5), torch),
+		]),
 	]
 
 
