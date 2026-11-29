@@ -276,6 +276,18 @@ static func _static_init() -> void:
 			LightDef.new(Vector2(12.5, 10.5), torch),
 			LightDef.new(Vector2(7.5, 12.5), torch),
 		]),
+		LevelDef.new("Nivel 10 - ¿Se acabó?", _decode(MAP_10), Vector2(1.5, 8), [
+			EnemySpawn.new(Vector2(5.5, 8), 10000.0, EnemyType.SENTINEL),
+		], [
+			LightDef.new(Vector2(4, 4), torch),
+			LightDef.new(Vector2(8, 4), torch),
+			LightDef.new(Vector2(12, 4), torch),
+			LightDef.new(Vector2(4, 8), torch),
+			LightDef.new(Vector2(12, 8), torch),
+			LightDef.new(Vector2(4, 12), torch),
+			LightDef.new(Vector2(8, 12), torch),
+			LightDef.new(Vector2(12, 12), torch),
+		]),
 	]
 
 
@@ -459,4 +471,23 @@ const MAP_9 := """
 7044000501102207
 7000000000000007
 7777777777777777
+"""
+
+const MAP_10 := """
+3333333333333333
+3000000000000003
+3000000000000003
+3000000000000003
+3000000000000003
+3000000000000003
+3000000000000003
+3000000330000003
+3000000330000003
+3000000000000003
+3000000000000003
+3000000000000003
+3000000000000003
+3000000000000003
+3000000000000003
+3333333333333333
 """

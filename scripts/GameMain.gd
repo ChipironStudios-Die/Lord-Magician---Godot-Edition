@@ -2202,7 +2202,9 @@ func _set_phase(phase: int) -> void:
 		_play_music("bgm_boss5_game")
 	if phase == GamePhase.PLAYING and _level_index + 1 == 8:
 		_play_music("bgm_boss8_game")
-	if phase == GamePhase.PLAYING and (_level_index + 1 != 5 and _level_index + 1 != 8):
+	if phase == GamePhase.PLAYING and _level_index + 1 == 10:
+		_play_music("bgm_boss10_game")
+	if phase == GamePhase.PLAYING and (_level_index + 1 != 5 and _level_index + 1 != 8 and _level_index + 1 != 10):
 		_play_music("bgm_regular_game")
 
 	# En PC, el ratón no se usa para apuntar (el disparo sigue _player.angle),
@@ -2379,7 +2381,7 @@ func rpc_request_enemy_hit(enemy_index: int, damage: float) -> void:
 # =====================================================================
 
 func _load_audio() -> void:
-	for sound_name in ["bgm_menu", "bgm_regular_game", "bgm_boss5_game", "bgm_boss8_game", "bgm_finalboss_game", "snd_shoot", "snd_player_hit", "snd_enemy_red", "snd_enemy_green", "snd_enemy_blue", "snd_enemy_boss", "snd_enemy_sentinel"]:
+	for sound_name in ["bgm_menu", "bgm_regular_game", "bgm_boss5_game", "bgm_boss8_game", "bgm_boss10_game", "bgm_finalboss_game", "snd_shoot", "snd_player_hit", "snd_enemy_red", "snd_enemy_green", "snd_enemy_blue", "snd_enemy_boss", "snd_enemy_sentinel"]:
 		var path := "res://assets/audio/%s.ogg" % sound_name
 		if not ResourceLoader.exists(path):
 			continue
